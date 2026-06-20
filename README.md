@@ -92,7 +92,7 @@ notify:
 
 ```bash
 # OCS 账号（必填）
-OCS_PHONE=13793379836
+OCS_PHONE=your_phone_number
 OCS_PASSWORD=your_password
 
 # Hermes API（飞书通知用）
@@ -205,4 +205,4 @@ courier-tracker/
 
 ## License
 
-MIT
+[GNU General Public License v2.0](LICENSE)
