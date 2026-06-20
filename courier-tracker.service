@@ -1,0 +1,19 @@
+[Unit]
+Description=快递追踪系统 (Courier Tracker)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/courier-tracker
+ExecStart=/usr/bin/python3 run.py daemon
+Restart=on-failure
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+
+# 环境变量从 .env 读取
+EnvironmentFile=-/root/courier-tracker/.env
+
+[Install]
+WantedBy=multi-user.target
