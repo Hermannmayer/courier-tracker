@@ -17,10 +17,6 @@ def _ensure_env():
     env_path = _BASE_DIR / ".env"
     if env_path.exists():
         load_dotenv(env_path)
-    # 也检查 Hermes 的 .env（作为 fallback）
-    hermes_env = Path.home() / ".hermes" / ".env"
-    if hermes_env.exists():
-        load_dotenv(hermes_env, override=False)
     _env_loaded = True
 
 
